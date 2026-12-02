@@ -192,6 +192,7 @@ let elapsed=0;
 let prev=0;
 let hudTime=0;
 hud();
+ui.start.disabled=false;
 function tick(time) {
   const delta=Math.min(.05,(time-(prev || time))/1000);
   prev=time;
