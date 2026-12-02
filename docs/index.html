@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101318">
+  <meta name="description" content="Pilot MYH-01 Sentinel and protect the Nexus Archive in an original arcade defense game.">
+  <title>Defense Protocol · The Last Firewall</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <header class="masthead"><a href="https://github.com/ousama52" class="archive-link">◇ &nbsp; The Nexus Archive</a><span>MYH-01 / DEFENSE SYSTEMS</span></header>
+  <main>
+    <div class="intro">
+      <div><p class="eyebrow">SENTINEL FLIGHT CONTROL</p><h1>Defense Protocol</h1><p class="subtitle">The Last Firewall</p></div>
+      <div class="header-actions"><button id="sound" type="button" aria-pressed="false">Sound off</button><button id="pause" type="button" disabled>Pause</button></div>
+    </div>
+    <section class="console" aria-label="Defense Protocol game">
+      <div class="flight">
+        <div class="frame-label"><span>◈ &nbsp; LIVE DEFENSE FIELD</span><span id="flight-status">STANDBY</span></div>
+        <div class="arena" id="arena">
+          <canvas id="field" width="800" height="620" aria-label="Defense field. Use A and D or arrow keys to move, Space to fire, Shift for firewall, and Escape to pause.">Defense Protocol requires Canvas support.</canvas>
+          <div class="overlay" id="overlay">
+            <div class="brief">
+              <img src="assets/sentinel.svg" width="280" height="156" alt="">
+              <p class="eyebrow" id="overline">MISSION BRIEF</p>
+              <h2 id="overlay-title" tabindex="-1">The Archive is under attack</h2>
+              <p id="result">Pilot MYH-01 Sentinel through six waves. Protect the Technology Core and disable the Rootkit.</p>
+              <p id="awards" hidden></p>
+              <div class="mission-actions"><button class="primary" id="start" type="button">Start mission</button><a id="return" href="https://github.com/ousama52" hidden>Return to Archive</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="touch" aria-label="Touch controls"><button data-input="left" aria-label="Move left">←</button><button data-input="right" aria-label="Move right">→</button><button data-input="fire">Fire</button><button data-input="shield">Firewall</button></div>
+        <p class="controls"><kbd>A</kbd><kbd>D</kbd> or <kbd>←</kbd><kbd>→</kbd> Move <kbd>Space</kbd> Fire <kbd>Shift</kbd> Firewall <kbd>Esc</kbd> Pause</p>
+      </div>
+      <aside class="telemetry" aria-label="Mission telemetry">
+        <div class="frame-label"><span>◈ &nbsp; SYSTEM TELEMETRY</span></div>
+        <div class="integrity"><div class="dial" id="dial"><strong id="integrity">100%</strong></div><div><h2>System integrity</h2><span id="integrity-state">STABLE</span></div></div>
+        <dl class="stats"><div><dt>Wave</dt><dd id="wave">01 / 06</dd></div><div><dt>Threats neutralized</dt><dd id="kills">0</dd></div><div><dt>Score</dt><dd id="score">0</dd></div><div><dt>Personal best</dt><dd id="best">0</dd></div></dl>
+        <div class="subpanel"><h2>Active defense module</h2><p id="defense">Firewall ready</p><p id="boosts" hidden></p></div>
+        <div class="subpanel"><h2>Technology Core status</h2><ul id="modules"></ul></div>
+      </aside>
+    </section>
+    <p class="event" id="event" role="status"></p>
+    <noscript>Enable JavaScript to play Defense Protocol.</noscript>
+  </main>
+  <footer><span>DESIGNED AND ENGINEERED BY MIN YE HTUT</span><a href="https://github.com/ousama52">Return to Archive ↗</a></footer>
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+:root {
+  color-scheme:dark;
+  --midnight:#101318;
+  --graphite:#242930;
+  --lunar:#858F9D;
+  --ice:#E4EBF5;
+  --technical:"IBM Plex Mono",ui-monospace,monospace;
+  --body:Inter,system-ui,sans-serif;
+  --classical:Cinzel,Georgia,serif;
+  --rule:color-mix(in srgb,var(--lunar) 40%,transparent);
+}
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:var(--midnight); color:var(--ice); font:15px/1.5 var(--body); }
+a { color:inherit; text-underline-offset:4px; }
+button { font:inherit; color:var(--ice); background:var(--graphite); border:1px solid var(--lunar); cursor:pointer; padding:.65rem 1rem; }
+button:hover:not(:disabled) { background:var(--ice); color:var(--midnight); }
+button:disabled { opacity:.55; cursor:default; }
+:focus-visible { outline:2px solid var(--ice); outline-offset:4px; }
+@font-face { font-family:Cinzel; src:url("../assets/fonts/cinzel.woff2") format("woff2"); font-style:normal; font-weight:400 900; font-display:swap; }
+@font-face { font-family:"Cormorant Garamond"; src:url("../assets/fonts/cormorantgaramond.woff2") format("woff2"); font-style:normal; font-weight:300 700; font-display:swap; }

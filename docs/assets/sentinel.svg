@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 156" role="img" aria-labelledby="name">
+<title id="name">MYH-01 Sentinel</title>
+<g fill="none" stroke="#858F9D" opacity=".6">
+  <ellipse cx="140" cy="80" rx="111" ry="38" transform="rotate(-12 140 80)"/>
+  <ellipse cx="140" cy="80" rx="111" ry="38" transform="rotate(12 140 80)"/>
+  <circle cx="140" cy="80" r="66" stroke-dasharray="1 4"/><path d="M2 80h44m188 0h44"/>
+</g>
+<g transform="translate(140 78)" stroke="#E4EBF5">
+  <path fill="#242930" stroke-width="1.6" d="M0-60 20-17 60 32 24 25 0 41-24 25-60 32-20-17Z"/>
+  <path fill="#101318" d="M0-44 16 19 0 29-16 19Z"/>
+  <path fill="#858F9D" d="M-22-6-49 25-25 19ZM22-6 49 25 25 19Z"/>
+  <path fill="#E4EBF5" d="M0-19 6-2 0 6-6-2Z"/>
+  <path fill="none" d="m-12 39 12 20 12-20m-30 0-10 11m46-11 10 11"/>
+</g>
+</svg>
