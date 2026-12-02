@@ -1,4 +1,4 @@
-![The Nexus Archive. Min Ye Htut, Guardian of Systems. Architect of Tomorrow. MYH-01, system operational.](assets/nexus-header.svg)
+![The Nexus Archive. Min Ye Htut, Guardian of Systems. Architect of Tomorrow. MYH-01, system operational.](assets/nexus-profile-hero.svg)
 
 <p align="center">JAPAN · SOFTWARE ENGINEERING · DIGITAL TRANSFORMATION</p>
 
@@ -12,7 +12,7 @@ I’m **Min Ye Htut**, a software engineer based in Japan. My work spans web app
 
 ## Chapter III — Technology Constellation
 
-![MYH-01 Technology Core and its application, database, and cloud technologies](assets/technology-constellation.svg)
+![MYH-01 Technology Core and its application, database, and cloud technologies](assets/technology-orbital-map.svg)
 
 - **Frontend** · React, JavaScript, TypeScript, HTML, CSS
 - **Backend** · Laravel, PHP, .NET, VB.NET

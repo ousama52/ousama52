@@ -73,7 +73,7 @@ hero = f'''<ellipse cx="450" cy="220" rx="410" ry="291" fill="url(#halo)"/>
 {txt("SYSTEM OPERATIONAL",852,516,17,ICE,"end")}
 <circle cx="635" cy="510" r="4" fill="{ICE}"/>
 <circle class="motion" cx="635" cy="510" r="8" fill="none" stroke="{ICE}"><animate attributeName="opacity" values=".2;1;.2" dur="6s" repeatCount="indefinite"/></circle>'''
-write("nexus-header",550,hero,"The Nexus Archive — Min Ye Htut","Guardian of Systems. Architect of Tomorrow. MYH-01, system operational.")
+write("nexus-profile-hero",550,hero,"The Nexus Archive — Min Ye Htut","Guardian of Systems. Architect of Tomorrow. MYH-01, system operational.")
 
 def strip(name,title,left,right,h=130):
     body=f'<ellipse cx="450" cy="{h/2}" rx="290" ry="90" fill="url(#halo)"/>{emblem(82,h/2,.68)}{emblem(818,h/2,.68)}'
@@ -105,7 +105,7 @@ for index, name in enumerate(orbit_labels):
 body += f'<g class="motion"><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="28s" repeatCount="indefinite"/><circle cx="{cx+260}" cy="{cy}" r="4" fill="{ICE}"/></g>'
 body += emblem(cx,cy,.98)+txt("MYH-01 CORE",cx,cy+63,17,ICE,"middle")
 body += txt("CONNECTED SYSTEMS / CORE ARCHITECTURE",cx,645,17,GREY,"middle")
-write("technology-constellation",678,body,"Technology Constellation","MYH-01 Core with eight highlighted technology nodes. The full stack follows in the README.",800)
+write("technology-orbital-map",678,body,"Technology Constellation","MYH-01 Core with eight highlighted technology nodes. The full stack follows in the README.",800)
 
 identity = ""
 for index, (label, value) in enumerate([("DESIGNATION","MYH-01"),("CLASSIFICATION","ENGINEER"),("BASE","JAPAN")]):
