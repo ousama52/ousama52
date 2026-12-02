@@ -1,8 +1,6 @@
-# The Nexus Archive
-
-## Chapter I — The Nexus Archive
-
 ![The Nexus Archive. Min Ye Htut, Guardian of Systems. Architect of Tomorrow. MYH-01, system operational.](assets/nexus-header.svg)
+
+<p align="center">JAPAN · SOFTWARE ENGINEERING · DIGITAL TRANSFORMATION</p>
 
 ## Chapter II — Identity Archive
 
@@ -10,14 +8,11 @@
 
 I’m **Min Ye Htut**, a software engineer based in Japan. My work spans web applications, enterprise desktop software, AI integrations, cloud infrastructure, and database systems. I use these systems to modernize workflows and automate business processes.
 
-| Identifier | Role | Location |
-| --- | --- | --- |
-| MYH-01 | Software Engineer | Japan |
+![Designation MYH-01 · Classification Engineer · Base Japan](assets/identity-metadata.svg)
 
 ## Chapter III — Technology Constellation
 
 ![MYH-01 Technology Core and its application, database, and cloud technologies](assets/technology-constellation.svg)
-![MYH-01 Technology Core and its AI, business platform, and development tools](assets/technology-constellation-systems.svg)
 
 - **Frontend** · React, JavaScript, TypeScript, HTML, CSS
 - **Backend** · Laravel, PHP, .NET, VB.NET
@@ -31,12 +26,13 @@ I’m **Min Ye Htut**, a software engineer based in Japan. My work spans web app
 
 ![Mission Records · Public repositories](assets/mission-header.svg)
 
-| Mission | Repository | Primary language | Stars¹ |
-| --- | --- | --- | ---: |
-| MYH-M01 | [TelegramBot](https://github.com/ousama52/TelegramBot) | TypeScript | 0 |
-| MYH-M02 | [Telegram-Memo](https://github.com/ousama52/Telegram-Memo) | C# | 0 |
-| MYH-M03 | [EAMS](https://github.com/ousama52/EAMS) | TypeScript | 1 |
-| MYH-M04 | [JPath](https://github.com/ousama52/JPath) | C# | 1 |
+[![View mission record MYH-M01 for TelegramBot](assets/mission-01.svg)](https://github.com/ousama52/TelegramBot)
+
+[![View mission record MYH-M02 for Telegram-Memo](assets/mission-02.svg)](https://github.com/ousama52/Telegram-Memo)
+
+[![View mission record MYH-M03 for EAMS](assets/mission-03.svg)](https://github.com/ousama52/EAMS)
+
+[![View mission record MYH-M04 for JPath](assets/mission-04.svg)](https://github.com/ousama52/JPath)
 
 <details>
 <summary>Open mission descriptions</summary>

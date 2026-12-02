@@ -27,7 +27,7 @@ class ProfileTest(unittest.TestCase):
     def test_all_readme_images_resolve(self):
         readme = (ROOT/"README.md").read_text()
         images = re.findall(r"!\[[^\]]*\]\(([^)]+)\)",readme)
-        self.assertEqual(len(images),10)
+        self.assertEqual(len(images),14)
         for image in images:
             self.assertTrue((ROOT/image).is_file(), image)
 

@@ -3,6 +3,7 @@ import argparse
 from pathlib import Path
 from html import escape
 from random import Random
+from math import cos, sin, pi
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 
@@ -50,20 +51,29 @@ def emblem(x,y,scale=1):
 
 rng = Random(52)
 stars = ''.join(f'<circle cx="{rng.randrange(25,875)}" cy="{rng.randrange(25,395)}" r="{rng.choice([.6,.8,1.3])}" fill="{ICE}" opacity=".36"/>' for _ in range(115))
-orbits = f'''<g fill="none" stroke="{GREY}" opacity=".65"><circle r="133" stroke-dasharray="1 6"/><circle r="142" opacity=".48"/><ellipse rx="273" ry="70" transform="rotate(-13)"/><ellipse rx="273" ry="70" transform="rotate(13)" opacity=".32"/><path d="M-166 0H-117M117 0H166M0-157V-139M0 139V157"/></g>'''
-hero = f'''<ellipse cx="450" cy="177" rx="345" ry="185" fill="url(#halo)"/>{stars}
-<g class="motion" fill="{ICE}"><animateTransform attributeName="transform" type="translate" values="0 0;9 -8;0 0" dur="24s" repeatCount="indefinite"/><circle cx="172" cy="99" r="2"/><circle cx="733" cy="144" r="1.4"/><circle cx="682" cy="298" r="1.7"/></g>
-<g transform="translate(450 165)">{orbits}<g class="motion"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="44s" repeatCount="indefinite"/><circle r="133" fill="none" stroke="{ICE}" stroke-dasharray="39 797"/><circle cx="-133" r="3" fill="{ICE}"/></g></g>
-{txt("NEXUS ARCHIVE  /  ACCESS OPEN",45,52)}{txt("JAPAN  /  MYH-01",855,52,12,GREY,"end")}
-{emblem(450,137,1.24)}
-<rect x="75" y="228" width="750" height="136" fill="{DARK}" opacity=".89"/>
-{lettering("THE NEXUS ARCHIVE",450,274,51)}
-{lettering("MIN YE HTUT",450,315,27)}
-{txt("GUARDIAN OF SYSTEMS",450,344,15,ICE,"middle")}
-{lettering("Architect of Tomorrow.",450,376,25,cormorant)}
-<path d="M46 401H282M618 401H854" stroke="{GREY}" opacity=".55"/>
-{txt("MYH-01 // SYSTEM OPERATIONAL",450,406,14,ICE,"middle")}'''
-write("nexus-header",429,hero,"The Nexus Archive — Min Ye Htut","Guardian of Systems. Architect of Tomorrow. MYH-01, system operational. An orbital emblem over a starfield.")
+rings = "".join(f'<circle cx="450" cy="215" r="{r}" fill="none" stroke="{GREY}" opacity=".25"/>' for r in (66,101,134,172,218,269,327))
+hero = f'''<ellipse cx="450" cy="220" rx="410" ry="291" fill="url(#halo)"/>
+{stars}{rings}
+<g class="motion" fill="{ICE}" opacity=".5"><animateTransform attributeName="transform" type="translate" values="0 0;12 -10;0 0" dur="24s" repeatCount="indefinite"/><circle cx="120" cy="134" r="2"/><circle cx="744" cy="117" r="2"/><circle cx="775" cy="405" r="1.5"/></g>
+<g class="motion" fill="none" stroke="{ICE}">
+<animateTransform attributeName="transform" type="rotate" from="0 450 215" to="360 450 215" dur="58s" repeatCount="indefinite"/>
+<circle cx="450" cy="215" r="172" stroke-dasharray="20 1061" opacity=".68"/>
+<circle cx="450" cy="215" r="218" stroke-dasharray="2 1368" stroke-width="3"/>
+</g>
+<circle cx="450" cy="215" r="218" stroke="{GREY}" fill="none" stroke-dasharray="1 15" opacity=".55"/>
+{emblem(450,105,1.35)}
+{txt("CHAPTER I",48,56,15,GREY)}
+{txt("T H E   N E X U S   A R C H I V E",450,198,21,GREY,"middle")}
+<rect x="64" y="222" width="772" height="170" fill="{DARK}" opacity=".94"/>
+{lettering("MIN YE HTUT",450,310,79)}
+{lettering("GUARDIAN OF SYSTEMS",450,365,31)}
+<path d="M270 408H630" stroke="{GREY}" opacity=".66"/>
+{lettering("Architect of Tomorrow.",450,454,38,cormorant)}
+{txt("DESIGNATION / MYH-01",48,516,17,GREY)}
+{txt("SYSTEM OPERATIONAL",852,516,17,ICE,"end")}
+<circle cx="635" cy="510" r="4" fill="{ICE}"/>
+<circle class="motion" cx="635" cy="510" r="8" fill="none" stroke="{ICE}"><animate attributeName="opacity" values=".2;1;.2" dur="6s" repeatCount="indefinite"/></circle>'''
+write("nexus-header",550,hero,"The Nexus Archive — Min Ye Htut","Guardian of Systems. Architect of Tomorrow. MYH-01, system operational.")
 
 def strip(name,title,left,right,h=130):
     body=f'<ellipse cx="450" cy="{h/2}" rx="290" ry="90" fill="url(#halo)"/>{emblem(82,h/2,.68)}{emblem(818,h/2,.68)}'
@@ -75,31 +85,45 @@ strip("mission-header","Mission Records","PUBLIC REPOSITORIES","GITHUB")
 strip("transmission-footer","The Archive Endures.","DESIGNED AND ENGINEERED BY MIN YE HTUT","END OF TRANSMISSION.")
 strip("defense-launch","Launch Defense Protocol","GITHUB PAGES","OPEN GAME")
 
-groups = [
-    ("Frontend",["React","JavaScript","TypeScript","HTML","CSS"]),
-    ("Backend",["Laravel","PHP",".NET","VB.NET"]),
-    ("Database",["Oracle Database"]),
-    ("Cloud",["AWS","AWS Lambda","AWS Amplify"]),
-    ("Artificial Intelligence",["OpenAI API"]),
-    ("Business Platforms",["Microsoft Power Platform","WordPress","Salesforce"]),
-    ("Development Tools",["Git","GitHub"]),
-]
-for side in (0,1):
-    subset = groups[:4] if side == 0 else groups[4:]
-    body = f'<ellipse cx="340" cy="210" rx="270" ry="190" fill="url(#halo)"/>{lettering("Technology Constellation",340,60,34)}'
-    body+=f'<g transform="translate(340 184) scale(.46)">{orbits}</g>{emblem(340,177,.8)}'
-    body+=f'<g class="motion"><animateTransform attributeName="transform" type="rotate" from="0 340 184" to="360 340 184" dur="28s" repeatCount="indefinite"/><circle cx="407" cy="184" r="3" fill="{ICE}"/></g>'
-    body+=txt("MYH-01 TECHNOLOGY CORE",340,258,17,ICE,"middle")
-    height=600 if side==0 else 520
-    for i,(group,nodes) in enumerate(subset):
-        x=56+(i%2)*312
-        y=323+(i//2)*142
-        body+=f'<path d="M340 269Q{x+102} {y-46} {x} {y-3}" fill="none" stroke="{GREY}" opacity=".55"/>'
-        body+=txt(group.upper(),x,y,15,ICE)
-        for j,node in enumerate(nodes):
-            ny=y+25+j*20
-            body+=f'<path d="M{x} {ny-5}l4-4 4 4-4 4Z" fill="{GREY}"/>'+txt(node,x+16,ny,16,ICE)
-    write("technology-constellation"+("-systems" if side else ""),height,body,"Technology Constellation","; ".join(k+": "+", ".join(v) for k,v in subset),680)
+orbit_labels = ["React", "AWS", "Oracle", "Laravel", ".NET", "OpenAI", "Power Platform", "TypeScript"]
+cx, cy = 400, 351
+body = f'<ellipse cx="{cx}" cy="{cy}" rx="328" ry="274" fill="url(#halo)"/>'
+body += lettering("Technology Constellation",cx,70,35)
+for radius in (65,99,145,215,260):
+    body += f'<circle cx="{cx}" cy="{cy}" r="{radius}" fill="none" stroke="{GREY}" stroke-dasharray="2 5" opacity=".51"/>'
+for index, name in enumerate(orbit_labels):
+    angle = index*pi/4-pi/2
+    x, y = round(cx+215*cos(angle)), round(cy+215*sin(angle))
+    body += f'<path d="M{cx} {cy}L{x} {y}" stroke="{GREY}" opacity=".55"/>'
+for index, name in enumerate(orbit_labels):
+    angle = index*pi/4-pi/2
+    x, y = round(cx+215*cos(angle)), round(cy+215*sin(angle))
+    body += f'<circle cx="{x}" cy="{y}" r="52" fill="{METAL}" stroke="{GREY}"/><circle cx="{x}" cy="{y}" r="44" fill="none" stroke="{ICE}" opacity=".42"/>'
+    lines = name.split() if len(name)>10 else [name]
+    for row, line in enumerate(lines):
+        body += txt(line.upper(),x,y+6+20*row-10*(len(lines)-1),14 if len(line)>=9 else 18,ICE,"middle")
+body += f'<g class="motion"><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="28s" repeatCount="indefinite"/><circle cx="{cx+260}" cy="{cy}" r="4" fill="{ICE}"/></g>'
+body += emblem(cx,cy,.98)+txt("MYH-01 CORE",cx,cy+63,17,ICE,"middle")
+body += txt("CONNECTED SYSTEMS / CORE ARCHITECTURE",cx,645,17,GREY,"middle")
+write("technology-constellation",678,body,"Technology Constellation","MYH-01 Core with eight highlighted technology nodes. The full stack follows in the README.",800)
+
+identity = ""
+for index, (label, value) in enumerate([("DESIGNATION","MYH-01"),("CLASSIFICATION","ENGINEER"),("BASE","JAPAN")]):
+    x = 38+index*280
+    identity += f'<rect x="{x}" y="32" width="264" height="112" fill="{METAL}" stroke="{GREY}"/>'
+    identity += txt(label,x+132,66,18,GREY,"middle")+lettering(value,x+132,114,29)
+write("identity-metadata",176,identity,"Identity metadata","Designation MYH-01. Classification engineer. Base Japan.")
+
+for number, name, language, stars in [
+    ("01","TelegramBot","TYPESCRIPT",0),("02","Telegram-Memo","C#",0),
+    ("03","EAMS","TYPESCRIPT",1),("04","JPath","C#",1),
+]:
+    card = f'<path d="M45 105H850" stroke="{GREY}" opacity=".45"/>{emblem(803,63,.62)}'
+    card += txt(f"MYH-M{number} / PUBLIC REPOSITORY",55,49,16,GREY)
+    card += f'<text x="55" y="85" font-size="28" font-family="monospace" fill="{ICE}">{name}</text>'
+    card += txt(f"{language} / {stars} {'STAR' if stars==1 else 'STARS'}",55,137,18,ICE)
+    card += txt("VIEW RECORD  ↗",845,137,17,ICE,"end")
+    write(f"mission-{number}",169,card,name,f"{language}. {stars} stars in the README snapshot.")
 
 body=f'''<ellipse cx="609" cy="221" rx="270" ry="163" fill="url(#halo)"/>
 {lettering("Defense Protocol",450,74,49)}{txt("THE LAST FIREWALL",450,105,17,ICE,"middle")}
