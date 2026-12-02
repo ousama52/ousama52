@@ -71,7 +71,7 @@ Pilot MYH-01 Sentinel through six waves and defend React, Laravel, Oracle, .NET,
 ## Chapter VIII — Transmission Channel
 
 - **GitHub** · [@ousama52](https://github.com/ousama52)
-- **Email** · To be supplied
+- **Email** · [minyehtutkpg@gmail.com](mailto:minyehtutkpg@gmail.com)
 - **Professional network** · To be supplied
 
 ![The Archive Endures. Designed and engineered by Min Ye Htut. End of Transmission.](assets/transmission-footer.svg)
