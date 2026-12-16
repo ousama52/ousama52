@@ -2,7 +2,7 @@
 
 <p align="center"><strong>SOFTWARE ENGINEERING &nbsp; ✦ &nbsp; DIGITAL TRANSFORMATION &nbsp; ✦ &nbsp; JAPAN</strong></p>
 
-![01 — The Transmission](assets/section-01.svg)
+## The Transmission
 
 > In a world of complicated systems, there is always a better way to build.
 
@@ -10,7 +10,7 @@ I’m **Min Ye Htut**, a software engineer based in Japan. I build applications 
 
 [Explore my repositories](https://github.com/ousama52?tab=repositories) &nbsp; · &nbsp; [Get in touch](mailto:minyehtutkpg@gmail.com)
 
-![02 — Mission Files](assets/section-02.svg)
+## Mission Files
 
 **Selected projects** &nbsp; · &nbsp; Four transmissions from the development archive.
 
@@ -22,7 +22,7 @@ I’m **Min Ye Htut**, a software engineer based in Japan. I build applications 
 
 [![JPath — A .NET MAUI app for navigating Japan immigration procedures and everyday preparation.](assets/project-04.svg)](https://github.com/ousama52/JPath)
 
-![03 — The Toolkit](assets/section-03.svg)
+## The Toolkit
 
 The technology behind the missions.
 
@@ -31,11 +31,10 @@ The technology behind the missions.
 **Cloud & data** &nbsp; AWS · Firebase · Oracle Database  
 **More** &nbsp; OpenAI API · Power Platform · WordPress · Salesforce
 
-![04 — Defense Protocol](assets/section-04.svg)
+## Defense Protocol
 
 [![Defense Protocol — Play the browser game](assets/defense-preview.svg)](https://ousama52.github.io/ousama52/)
 
-[**Launch the game ↗**](https://ousama52.github.io/ousama52/)  
 A small browser game about defending the core. Built with HTML, CSS, Canvas, and JavaScript. Six waves. One mission.
 
 ---
