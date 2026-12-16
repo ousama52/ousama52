@@ -19,7 +19,5 @@ preview = f'''<!doctype html>
 <aside aria-label="Profile sidebar"><div class="avatar" role="img" aria-label="Existing profile avatar placeholder">MYH</div><h1>Min Ye Htut</h1><p>@ousama52</p><p>Software Engineer · Japan</p></aside>
 <div><section class="box" aria-label="Profile README"><div class="path">ousama52 / README.md</div>
 <article>{content}</article></section>
-<section class="box lower"><h2>Example pinned repositories</h2><div class="pins"><a href="https://github.com/ousama52/TelegramBot">TelegramBot</a><a href="https://github.com/ousama52/Telegram-Memo">Telegram-Memo</a></div></section>
-<section class="box lower activity"><h2>Contribution activity</h2><p><a href="https://github.com/ousama52#year-list-container">Open GitHub’s native calendar</a></p><img src="../assets/contribution-matrix.svg" alt="Observed public event matrix for the last 84 days"></section>
 </div></main></body></html>'''
 (root/"preview"/"index.html").write_text(preview,encoding="utf-8")

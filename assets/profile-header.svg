@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Min Ye Htut — Software Engineer</title>
+  <desc id="desc">A developer's transmission from Japan, set against a cinematic starfield and orbital interface.</desc>
+  <defs>
+    <radialGradient id="space"><stop stop-color="#242930"/><stop offset="1" stop-color="#101318"/></radialGradient>
+    <linearGradient id="fade" x2="1" y2="0"><stop stop-color="#101318"/><stop offset="1" stop-color="#101318" stop-opacity="0"/></linearGradient>
+    <pattern id="stars" width="173" height="137" patternUnits="userSpaceOnUse"><circle cx="17" cy="22" r="1" fill="#E4EBF5" opacity=".65"/><circle cx="104" cy="72" r=".8" fill="#E4EBF5" opacity=".45"/><circle cx="150" cy="14" r=".7" fill="#E4EBF5" opacity=".3"/><circle cx="49" cy="112" r=".7" fill="#E4EBF5" opacity=".5"/></pattern>
+  </defs>
+  <rect width="1200" height="520" fill="url(#space)"/><rect width="1200" height="520" fill="url(#stars)"/>
+  <g fill="none" stroke="#858F9D" stroke-width="1">
+    <circle cx="933" cy="255" r="190" opacity=".18"/><circle cx="933" cy="255" r="154" opacity=".5" stroke-dasharray="3 9"/><circle cx="933" cy="255" r="132" opacity=".34"/><circle cx="933" cy="255" r="105" opacity=".55"/>
+    <path d="M711 255h444M933 32v446M792 114l282 282M792 396l282-282" opacity=".17"/>
+    <path d="M753 255a180 180 0 0 1 180-180M933 435a180 180 0 0 1-180-180" stroke="#E4EBF5" stroke-width="2" opacity=".7"/>
+    <path d="M865 255l68-77 68 77-68 77z M889 255l44-49 44 49-44 49z" stroke="#E4EBF5" opacity=".7"/>
+    <circle cx="933" cy="255" r="12" fill="#E4EBF5" opacity=".8"/>
+    <path d="M720 165l30-8 9-22 8 22 31 8-31 5-8 16-9-16z" fill="#242930" stroke="#E4EBF5" opacity=".7"/>
+    <path d="M1093 367l23-6 7-17 6 17 24 6-24 4-6 12-7-12z" fill="#242930" stroke="#E4EBF5" opacity=".5"/>
+    <path d="M720 165l-79 21m-6 2-34 9M1093 367l-50 17" stroke="#E4EBF5" opacity=".3"/>
+    <path d="M785 421h90m10 0h20 M1010 90h92m-92 6h54" opacity=".5"/>
+  </g>
+  <rect width="800" height="520" fill="url(#fade)"/>
+  <path d="M54 48h52 M54 48v34 M1146 48h-52 M1146 48v34 M54 472h52 M54 472v-34 M1146 472h-52 M1146 472v-34" fill="none" stroke="#858F9D" opacity=".7"/>
+  <text x="90" y="93" fill="#858F9D" font-family="Arial, sans-serif" font-size="13" letter-spacing="4">INCOMING TRANSMISSION  /  JAPAN</text>
+  <path d="M90 113h374" stroke="#858F9D" opacity=".5"/>
+  <text x="90" y="184" fill="#E4EBF5" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">THE DEVELOPER ARCHIVE</text>
+  <text x="86" y="275" fill="#E4EBF5" font-family="Georgia, serif" font-size="74" font-weight="bold" letter-spacing="2">MIN YE HTUT</text>
+  <text x="91" y="318" fill="#E4EBF5" opacity=".8" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">SOFTWARE ENGINEER  ·  SYSTEMS BUILDER</text>
+  <path d="M90 350h70" stroke="#E4EBF5" stroke-width="2"/>
+  <text x="90" y="391" fill="#858F9D" font-family="Arial, sans-serif" font-size="17">Building useful technology for a changing world.</text>
+  <text x="90" y="451" fill="#858F9D" font-family="monospace" font-size="11" letter-spacing="2">MYH / 01                                      END TRANSMISSION_</text>
+</svg>
