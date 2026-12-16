@@ -5,7 +5,7 @@ import re
 import markdown
 
 root = Path(__file__).resolve().parents[1]
-content = markdown.markdown((root/"README.md").read_text(encoding="utf-8"),extensions=["tables", "toc"])
+content = markdown.markdown((root/"README.md").read_text(encoding="utf-8"),extensions=["tables"])
 content = re.sub(r'src="assets/', 'src="../assets/', content)
 content = content.replace('href="https://ousama52.github.io/ousama52/"','href="../docs/"')
 preview = f'''<!doctype html>
